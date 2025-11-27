@@ -1,0 +1,165 @@
+/* CORPO */
+
+body {
+	font-family: serif;
+	color: #000000;
+}
+
+h1, h2, h3 {
+	font-family: Playfair Display, serif;
+	color: #CF0077;
+
+}
+
+
+/* Navegação */
+
+nav {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		background-color: #FFE6F1;
+}
+ 
+nav > a {
+ 
+			text-decoration: none;
+			color: #000000;
+			font-weight: 800;
+			font-size: 32px;
+			font-family: Yellowtail, serif;
+
+}
+ 
+nav ul {
+ 
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		list-style: none;
+		padding: 0;
+		width: 100%;
+ 
+}
+ 
+nav ul li {
+ 
+			text-align: center;
+			width: 100%;
+}
+ 
+nav ul li a {
+ 
+			display: inline-block;
+			padding: 10px 0;
+			width: 100%;
+			text-decoration: none;
+			color: #000000;
+}
+ 
+nav img {
+	position: absolute;
+	width: 150px;
+}
+
+/*Cabeçalho*/
+
+header {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		background-image: url("../img/fundorosa.webp");
+		background-color: cover;
+		background-repeat: no-repeat;
+		background-position: center;
+		background-size: cover;
+		color: #000000;
+		text-align: center;
+		padding: 20px;
+}
+
+header h1{
+
+	color: #FFFFFF;
+
+}
+
+header p{
+	margin-bottom: 2em;
+
+}
+
+#busque {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		text-align: center;
+		padding: 10px 10px 20px 20px;
+		background-color: #FFFFFF;
+		color: #000000;
+}
+
+#busque h2 {
+	color: #000000;
+}
+
+#busque p {
+	margin-bottom: 2.5em;
+	max-width: 1000px;
+
+}
+
+/*Psicologia*/
+
+#psicologia {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 30px;
+	background-color: #F0739B;
+	color: #FFFFFF;
+
+}
+
+#psicologia div {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		text-align: center;
+		margin-top: 30px;
+
+}
+
+/*Curiosidades*/
+
+#curiosidades {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		padding-top: 20px;
+		
+		
+} 
+
+#curiosidades h2 {
+		margin-bottom: 20px;
+
+
+}
+
+#curiosidades img {
+		width: 100%;
+
+}
+
+
+
+
+
+
+
+
+	
+
+
+
